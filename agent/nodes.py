@@ -384,17 +384,11 @@ def construir_prompt_sistema(state):
     )
 
 
-# =========================
-# CIERRE REAL DEL SISTEMA
-# =========================
 def transferir_a_humano():
     print("\n🚨 Transfiriendo con un asesor humano...")
     raise SystemExit
 
 
-# =========================
-# CHATBOT
-# =========================
 def chatbot(state):
     try:
         mensaje = state["messages"][-1].content.strip()
@@ -402,7 +396,6 @@ def chatbot(state):
         if not mensaje:
             return state
 
-        # 🔴 SI YA ESTÁ EN HANDOFF → NO HACES NADA MÁS
         if state.get("state") == "HANDOFF":
             return {
                 "messages": state["messages"],
@@ -433,10 +426,6 @@ def chatbot(state):
         REQUIERE_CLIENTE = ["accion"]
 
         flow = state.get("flow")
-
-        # =========================
-        # MEMORIA BASICA: NOMBRE
-        # =========================
         if not state.get("nombre_cliente") and not flow:
             return {
                 "messages": state["messages"] + [
@@ -464,73 +453,44 @@ def chatbot(state):
                 "esperando_nombre": False,
             }
 
-        # =========================
-        # FLUJO NUEVA GARANTIA
-        # =========================
         if state.get("garantia_flow") or es_gestion_garantia(mensaje):
             return gestionar_registro_garantia(state, mensaje)
 
-
-        # =========================
-        # FLUJO REGISTRO ACTIVO
-        # =========================
         if flow and flow.get("estado") not in [None, "completado"]:
-
             state["flow"], respuesta = customer_registration(flow, mensaje)
-
-            # aún no termina
             if state["flow"]["estado"] != "completado":
                 return {
                     "messages": state["messages"] + [AIMessage(content=respuesta)],
                     "flow": state["flow"]
                 }
 
-            # =========================
-            # FIN DE REGISTRO (CLAVE)
-            # =========================
             state["state"] = "HANDOFF"
             state["cliente_validado"] = True
-
             resultado = state["flow"].get("resultado")
 
             if resultado == "existente":
                 print("\n👤 Cliente existente validado correctamente\n")
-
             elif resultado == "nuevo":
                 print("\n🆕 Nuevo cliente registrado correctamente\n")
-
             else:
                 print("\n✅ Registro completado\n")
-
             transferir_a_humano()
 
-        # =========================
-        # INICIO REGISTRO
-        # =========================
         if intent in REQUIERE_CLIENTE and not state.get("cliente_validado", False):
-
             if not state.get("flow"):
                 state["flow"] = iniciar_registro()
-
             state["flow"], respuesta = customer_registration(state["flow"], mensaje)
-
             if state["flow"]["estado"] != "completado":
                 return {
                     "messages": state["messages"] + [AIMessage(content=respuesta)],
                     "flow": state["flow"]
                 }
-
-            # FIN DESDE INICIO
             state["state"] = "HANDOFF"
             state["cliente_validado"] = True
 
             print("\n✅ Registro completado desde inicio → HANDOFF\n")
             transferir_a_humano()
 
-
-        # =========================
-        # LLM NORMAL
-        # =========================
         response = llm_with_tools.invoke(
             [SystemMessage(content=construir_prompt_sistema(state))] + state["messages"]
         )

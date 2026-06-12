@@ -22,9 +22,6 @@ def customer_registration(flow, mensaje_usuario):
     estado = flow["estado"]
     datos = flow["datos"]
 
-    # =========================
-    # MENSAJE INICIAL
-    # =========================
     if flow.get("first_message", False):
         flow["first_message"] = False
         return flow, (
@@ -32,9 +29,6 @@ def customer_registration(flow, mensaje_usuario):
             "Empecemos con tu número de identificación (CC, TI, PPT)."
         )
 
-    # =========================
-    # IDENTIFICACIÓN
-    # =========================
     if estado == "identificacion":
 
         if not mensaje_usuario.isdigit():
@@ -55,7 +49,6 @@ def customer_registration(flow, mensaje_usuario):
 
         datos["identificacion"] = mensaje_usuario
 
-        # 👇 cliente existente = flujo termina
         if cliente:
             datos["cliente_id"] = cliente.get("cliente_id")
             datos["nombre_completo"] = cliente.get("nombre")
@@ -68,9 +61,6 @@ def customer_registration(flow, mensaje_usuario):
         flow["estado"] = "nombre"
         return flow, "¿Cuál es tu nombre completo?"
 
-    # =========================
-    # NOMBRE
-    # =========================
     elif estado == "nombre":
         patron = r"^[A-Za-zÁÉÍÓÚáéíóúÑñ ]{1,100}$"
 
@@ -81,9 +71,7 @@ def customer_registration(flow, mensaje_usuario):
         flow["estado"] = "telefono"
         return flow, "¿Cuál es tu teléfono?"
 
-    # =========================
-    # TELÉFONO
-    # =========================
+    
     elif estado == "telefono":
 
         if not mensaje_usuario.isdigit():
@@ -99,9 +87,6 @@ def customer_registration(flow, mensaje_usuario):
         flow["estado"] = "correo"
         return flow, "¿Cuál es tu correo electrónico?"
 
-    # =========================
-    # CORREO
-    # =========================
     elif estado == "correo":
 
         patron = r"^[^@]+@[^@]+\.[^@]+$"
