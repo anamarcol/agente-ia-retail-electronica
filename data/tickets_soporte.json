@@ -1,0 +1,111 @@
+[
+  {
+    "ticket_id": "SOP-001",
+    "garantia_id": "GAR-001",
+    "cliente_id": "CLI-001",
+    "producto": "MacBook Air M2",
+    "motivo": "Equipo no enciende",
+    "estado": "Abierto",
+    "prioridad": "Media",
+    "requiere_asesor": false
+  },
+  {
+    "ticket_id": "SOP-002",
+    "garantia_id": "GAR-005",
+    "cliente_id": "CLI-003",
+    "identificacion": "1020222529",
+    "producto": "Macbook Neo",
+    "motivo": "No enciende",
+    "estado": "Abierto",
+    "prioridad": "Media",
+    "requiere_asesor": false
+  },
+  {
+    "ticket_id": "SOP-003",
+    "garantia_id": "GAR-003",
+    "cliente_id": "CLI-003",
+    "identificacion": "1020222529",
+    "producto": "PC",
+    "motivo": "Mi tepc dejó de encender",
+    "estado": "Abierto",
+    "prioridad": "Media",
+    "requiere_asesor": false
+  },
+  {
+    "ticket_id": "SOP-004",
+    "garantia_id": "GAR-004",
+    "cliente_id": "CLI-003",
+    "identificacion": "1020222529",
+    "producto": "Televisor",
+    "motivo": "Mi televisor dejó de encender",
+    "estado": "Abierto",
+    "prioridad": "Media",
+    "requiere_asesor": false
+  },
+  {
+    "ticket_id": "SOP-005",
+    "garantia_id": "GAR-003",
+    "cliente_id": "CLI-003",
+    "identificacion": "1020222529",
+    "producto": "PC",
+    "motivo": "\"identificacion\": \"\"",
+    "estado": "Abierto",
+    "prioridad": "Media",
+    "requiere_asesor": false
+  },
+  {
+    "ticket_id": "SOP-006",
+    "garantia_id": "GAR-003",
+    "cliente_id": "CLI-003",
+    "identificacion": "1020222529",
+    "producto": "Macbook Neo",
+    "motivo": "No enciende",
+    "estado": "Abierto",
+    "prioridad": "Media",
+    "requiere_asesor": false
+  },
+  {
+    "ticket_id": "SOP-007",
+    "garantia_id": "GAR-003",
+    "cliente_id": "CLI-003",
+    "identificacion": "1020222529",
+    "producto": "Macbook Neo",
+    "motivo": "no enciende",
+    "estado": "Abierto",
+    "prioridad": "Media",
+    "requiere_asesor": false
+  },
+  {
+    "ticket_id": "SOP-008",
+    "garantia_id": "GAR-003",
+    "cliente_id": "CLI-003",
+    "identificacion": "1020222529",
+    "producto": "Macbook Neo",
+    "motivo": "No enciende",
+    "estado": "Abierto",
+    "prioridad": "Media",
+    "requiere_asesor": false
+  },
+  {
+    "ticket_id": "SOP-009",
+    "garantia_id": "GAR-003",
+    "cliente_id": "CLI-003",
+    "identificacion": "1020222529",
+    "producto": "PC",
+    "motivo": "No enciende",
+    "estado": "Abierto",
+    "prioridad": "Media",
+    "requiere_asesor": false
+  },
+  {
+    "ticket_id": "SOP-010",
+    "garantia_id": "GAR-003",
+    "cliente_id": "CLI-003",
+    "identificacion": "1020222529",
+    "producto": "PC",
+    "motivo": "No enciende",
+    "estado": "Abierto",
+    "prioridad": "Media",
+    "requiere_asesor": false
+  }
+]

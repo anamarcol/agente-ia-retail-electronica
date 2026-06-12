@@ -1,0 +1,26 @@
+[
+  {
+    "pedido_id": "PED-001",
+    "cliente_id": "CLI-001",
+    "producto": "MacBook Air M2",
+    "estado": "En tránsito",
+    "fecha_entrega": "2026-06-15",
+    "direccion": "Medellín"
+  },
+  {
+    "pedido_id": "PED-002",
+    "cliente_id": "CLI-002",
+    "producto": "Lenovo ThinkPad E14",
+    "estado": "Entregado",
+    "fecha_entrega": "2026-06-01",
+    "direccion": "Bogotá"
+  },
+  {
+    "pedido_id": "PED-003",
+    "cliente_id": "CLI-003",
+    "producto": "Macbook Neo",
+    "estado": "Entregado",
+    "fecha_entrega": "2026-06-11",
+    "direccion": "Cali"
+  }
+]

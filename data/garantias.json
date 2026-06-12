@@ -1,0 +1,31 @@
+[
+  {
+    "garantia_id": "GAR-001",
+    "cliente_id": "CLI-001",
+    "producto": "MacBook Air M2",
+    "estado": "En revisión",
+    "cobertura_hasta": "2027-06-15",
+    "ticket_id": "SOP-001",
+    "requiere_asesor": false
+  },
+  {
+    "garantia_id": "GAR-002",
+    "cliente_id": "CLI-002",
+    "producto": "Lenovo ThinkPad E14",
+    "estado": "Vigente",
+    "cobertura_hasta": "2026-12-01",
+    "ticket_id": null,
+    "requiere_asesor": false
+  },
+  {
+    "garantia_id": "GAR-003",
+    "cliente_id": "CLI-003",
+    "identificacion": "1020222529",
+    "producto": "PC",
+    "motivo": "No enciende",
+    "estado": "Registrada",
+    "cobertura_hasta": null,
+    "ticket_id": "SOP-010",
+    "requiere_asesor": false
+  }
+]

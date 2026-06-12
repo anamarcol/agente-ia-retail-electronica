@@ -1,0 +1,10 @@
+langchain
+langgraph
+langchain-google-genai
+langsmith
+python-dotenv
+pydantic
+fastapi
+uvicorn
+typing-extensions
+langchain_groq

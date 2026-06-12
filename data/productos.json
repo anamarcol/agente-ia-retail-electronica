@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "nombre": "MacBook Air M2",
+    "categoria": "portatil",
+    "precio": 4800000,
+    "uso": [
+      "diseño",
+      "oficina"
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "ASUS ROG Strix G16",
+    "categoria": "portatil",
+    "precio": 4200000,
+    "uso": [
+      "gaming",
+      "diseño"
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Lenovo ThinkPad E14",
+    "categoria": "portatil",
+    "precio": 3900000,
+    "uso": [
+      "oficina"
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Samsung Galaxy S25",
+    "categoria": "celular",
+    "precio": 4200000,
+    "uso": [
+      "fotografia",
+      "trabajo"
+    ]
+  },
+  {
+    "id": 5,
+    "nombre": "LG OLED C4",
+    "categoria": "televisor",
+    "precio": 6500000,
+    "uso": [
+      "entretenimiento"
+    ]
+  },
+  {
+    "id": 6,
+    "nombre": "MacBook Neo",
+    "categoria": "computador",
+    "precio": 3500000,
+    "uso": [
+      "escuela",
+      "universidad",
+      "diario",
+      "oficina"
+    ]
+  }
+]

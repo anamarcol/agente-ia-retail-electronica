@@ -1,0 +1,44 @@
+[
+  {
+    "cliente_id": "CLI-001",
+    "identificacion": "12345678",
+    "nombre": "Ana Colorado",
+    "telefono": "3001234567",
+    "correo": "ana@test.com"
+  },
+  {
+    "cliente_id": "CLI-002",
+    "identificacion": "87654321",
+    "nombre": "Carlos Perez",
+    "telefono": "3119876543",
+    "correo": "carlos@test.com"
+  },
+  {
+    "cliente_id": "CLI-003",
+    "identificacion": "1020222529",
+    "nombre": "Sara Rúa",
+    "telefono": "3147890965",
+    "correo": "sara@test.com"
+  },
+  {
+    "cliente_id": "CLI-004",
+    "identificacion": "1030445569",
+    "nombre": "Ana",
+    "telefono": "3158973456",
+    "correo": "ana@gmail.com"
+  },
+  {
+    "cliente_id": "CLI-005",
+    "identificacion": "10205567890",
+    "nombre": "Mariana",
+    "telefono": "3127890989",
+    "correo": "mariana@gmail.com"
+  },
+  {
+    "cliente_id": "CLI-006",
+    "identificacion": "1030444569",
+    "nombre": "Ana",
+    "telefono": "3145678990",
+    "correo": "ana@gmail.com"
+  }
+]

@@ -1,0 +1,2612 @@
+[
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T20:55:41",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T20:56:07",
+    "cliente": "Carlos",
+    "agente": "Gracias, Carlos. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:02:12",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:02:14",
+    "cliente": "Carlos",
+    "agente": "Gracias, Carlos. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:02:32",
+    "cliente": "Quiero saber dónde está mi pedido",
+    "agente": "Para poder ayudarte con tu pedido, necesito tu número de pedido o tu número de identificación, por favor.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:02:58",
+    "cliente": "87654321",
+    "agente": "Carlos, tu pedido con número PED-002, que incluye un Lenovo ThinkPad E14, ya fue entregado. La fecha de entrega fue el 1 de junio de 2026 en Bogotá.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:03:13",
+    "cliente": "Gracias",
+    "agente": "De nada, Carlos. ¿Hay algo más en lo que pueda ayudarte hoy?",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:03:17",
+    "cliente": "no",
+    "agente": "Perfecto. Que tengas un excelente día. ¡Hasta pronto!",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:03:55",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:03:57",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:04:09",
+    "cliente": "Mi computador no enciende, y tiene garantía",
+    "agente": "Entiendo, Sara. Para poder ayudarte con la garantía de tu computador, necesito algunos datos. ¿Me podrías indicar el número de la garantía, el modelo exacto del computador o tu número de identificación?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:06:11",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:06:13",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:06:25",
+    "cliente": "Quiero un macbook",
+    "agente": "Parece que no tenemos Macbooks disponibles en este momento, Sara. ¿Te interesaría algún otro tipo de portátil o te gustaría que buscara en otra categoría?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:07:16",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:07:17",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:07:39",
+    "cliente": "Necesito un portátil para dila universidad",
+    "agente": "Claro, Sara. Para poder recomendarte el portátil ideal para la universidad, ¿me podrías indicar cuál es tu presupuesto?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:07:47",
+    "cliente": "4 millones",
+    "agente": "¡Excelente, Sara! Con un presupuesto de 4 millones de pesos, te recomiendo el **MacBook Neo**.\n\nEste portátil es ideal para la universidad por varias razones:\n\n*   **Rendimiento:** Ofrece un rendimiento óptimo para tareas académicas, navegación web y uso de software común.\n*   **Portabilidad:** Es ligero y fácil de transportar, perfecto para llevarlo a clases y la biblioteca.\n*   **Duración de batería:** Su batería de larga duración te permitirá trabajar sin interrupciones durante todo el día.\n\nEspero que esta recomendación te sea útil. ¿Hay algo más en lo que pueda ayudarte?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 4000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:07:55",
+    "cliente": "Quiero comprarlo",
+    "agente": "Para continuar necesito validar tus datos.\nEmpecemos con tu número de identificación (CC, TI, PPT).",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 4000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:07:59",
+    "cliente": "1020222529",
+    "agente": "¿Cuál es tu nombre completo?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 4000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:08:02",
+    "cliente": "Sara Rúa",
+    "agente": "¿Cuál es tu teléfono?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 4000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:08:06",
+    "cliente": "3147890965",
+    "agente": "¿Cuál es tu correo electrónico?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 4000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:09:18",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:09:20",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:09:40",
+    "cliente": "Mi pc dejó de encender y aún tiene garantía",
+    "agente": "Entiendo, Sara. Para poder ayudarte con la garantía de tu PC, necesito algunos datos. ¿Me podrías indicar el número de garantía, el producto exacto o tu número de identificación? Con cualquiera de esos datos puedo consultar el estado de tu garantía.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:09:45",
+    "cliente": "1020222529",
+    "agente": "Sara, con el número de identificación que me proporcionaste (1020222529), no encuentro ninguna garantía registrada. ¿Estás segura de que ese es el número correcto o tienes algún otro dato como el número de garantía o el nombre exacto del producto?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:10:18",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:10:19",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:10:26",
+    "cliente": "quiero solicitar una garantía",
+    "agente": "Claro, Sara. Para poder ayudarte con la garantía, necesito algunos datos. Por favor, indícame el producto, el motivo de la solicitud y si tienes el número de garantía o tu número de identificación.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:10:43",
+    "cliente": "macbook neo, mi numero es 1020222529",
+    "agente": "Sara, he consultado el estado de la garantía para tu Macbook Neo con tu número de identificación, pero no he encontrado ninguna garantía registrada.\n\n¿Podrías verificar si el nombre del producto es correcto o si tienes el número de garantía a mano? Si no, podemos intentar registrar una nueva solicitud de garantía, pero necesitaría el motivo exacto de la falla o problema que presenta el equipo.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:11:18",
+    "cliente": "quiero registrar uno nuevo",
+    "agente": "Error temporal del sistema.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:13:49",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:13:51",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:14:02",
+    "cliente": "quiero solicitar una garantía de mi pc nuevo",
+    "agente": "Claro, Sara. Para poder ayudarte con la garantía de tu PC, necesito que me digas el motivo de la solicitud.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:14:11",
+    "cliente": "Mi pc no enciende",
+    "agente": "Entiendo, Sara. He registrado tu solicitud de garantía para tu PC con el motivo \"No enciende\". Tu número de garantía es GAR-003 y se ha generado un ticket de soporte con el número SOP-002. Te contactaremos pronto para dar seguimiento a tu caso.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:15:21",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:15:23",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:15:45",
+    "cliente": "quiero solicitar una garantía de mi pc nuevo",
+    "agente": "Error temporal del sistema.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:16:23",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:16:25",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:16:35",
+    "cliente": "Quiero solicitar una garantía de mi pc nuevo",
+    "agente": "Claro, Sara. Para poder ayudarte con la garantía de tu PC nuevo, necesito que me indiques el motivo de la solicitud. También, si tienes a mano el número de garantía o tu número de identificación, me sería de gran ayuda.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:16:56",
+    "cliente": "Mi pc no enciende, mi numero de identificación es 1020222529",
+    "agente": "Error temporal del sistema.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:18:02",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:18:04",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:18:09",
+    "cliente": "uiero solicitar una garantía de mi pc nuevo",
+    "agente": "Claro, Sara. Para poder ayudarte con la garantía de tu PC, necesito que me indiques el motivo de la solicitud.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:18:24",
+    "cliente": "Mi pc no enciende",
+    "agente": "Entiendo, Sara. He registrado tu solicitud de garantía para tu PC con el motivo \"No enciende\". Tu número de garantía es GAR-004 y se ha generado un ticket de soporte con el número SOP-003. Te mantendremos informada sobre el proceso.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:18:31",
+    "cliente": "quiero hablar con un agente",
+    "agente": "Entiendo, Sara. He escalado tu solicitud a un asesor humano. En breve, uno de nuestros agentes se pondrá en contacto contigo para ayudarte.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:39:42",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:39:44",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:39:52",
+    "cliente": "quiero solciitar una garantía",
+    "agente": "Claro, Sara. Para poder ayudarte con la solicitud de garantía, necesito que me proporciones la siguiente información:\n\n1.  **Producto** sobre el cual deseas solicitar la garantía.\n2.  **Motivo** de la solicitud de garantía.\n3.  Tu número de **identificación**.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:40:12",
+    "cliente": "Macbook neo, lo compré hace 1 semana y ya no enciende, 1020222529",
+    "agente": "Entiendo, Sara. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:40:35",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:40:37",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:40:48",
+    "cliente": "quiero solicitar una garantía",
+    "agente": "Claro, Sara. Para poder ayudarte con tu solicitud de garantía, necesito que me proporciones la siguiente información:\n\n1.  **Producto** al que le quieres solicitar la garantía.\n2.  **Motivo** de la solicitud de garantía.\n3.  Tu número de **identificación**.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:41:01",
+    "cliente": "Macbook neo \\",
+    "agente": "Gracias, Sara. Ya tengo el producto: Macbook Neo.\n\nAhora, por favor, dime el **motivo** de la solicitud de garantía y tu número de **identificación**.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:41:13",
+    "cliente": "Mi pc no enciende, 1020222529",
+    "agente": "Entiendo, Sara. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:50:54",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:50:56",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:51:05",
+    "cliente": "quiero solciitar una garantía",
+    "agente": "Claro, Sara. Para poder ayudarte con la solicitud de garantía, necesito que me proporciones la siguiente información:\n\n1.  **Producto** al que le quieres solicitar la garantía.\n2.  **Motivo** de la solicitud de garantía.\n3.  Tu número de **identificación**.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:51:15",
+    "cliente": "Macbook Neo, no enciende, 1020222529",
+    "agente": "Entiendo, Sara. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:51:35",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:51:37",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:51:46",
+    "cliente": "quiero solicitar una garantía",
+    "agente": "Claro, Sara. Para poder ayudarte con la solicitud de garantía, necesito que me proporciones la siguiente información:\n\n1.  **Producto** al que le quieres solicitar la garantía.\n2.  **Motivo** de la solicitud de garantía.\n3.  Tu número de **identificación**.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:51:55",
+    "cliente": "Macbook Neo, no enciende, 1020222529",
+    "agente": "Entiendo, Sara. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:52:07",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:52:20",
+    "cliente": "sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:52:29",
+    "cliente": "mi pc dejó de encender y tiene garantía",
+    "agente": "Entiendo, Sara. Para poder ayudarte con la garantía de tu PC, necesito algunos datos. ¿Me podrías indicar el número de garantía, el modelo de tu PC o tu número de identificación? Con cualquiera de esos datos puedo consultar el estado de tu garantía.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T21:52:45",
+    "cliente": "1020222529",
+    "agente": "Entiendo, Sara. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:02:35",
+    "cliente": "hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:02:37",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:02:58",
+    "cliente": "quiero una garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito el producto y el motivo de la solicitud y tu número de identificación.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:03:11",
+    "cliente": "Macbook Neo, no enciende, 1020222522",
+    "agente": "No encontré un cliente con esa identificación. Antes de registrar el caso necesito validar o registrar al cliente.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:03:36",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:03:40",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:03:44",
+    "cliente": "quiero una garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito el producto y el motivo de la solicitud y tu número de identificación.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:03:58",
+    "cliente": "Macbook Neo, no enciende, 1020222529",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:04:21",
+    "cliente": "Necesito hacer efectiva una nueva",
+    "agente": "Entiendo, Sara. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:04:41",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:04:42",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:04:52",
+    "cliente": "Mi tepc dejó de encender y tiene garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:04:57",
+    "cliente": "1020222529",
+    "agente": "Listo, Sara, validé la cobertura de garantía y registré el caso.\n- Garantía: GAR-003\n- Cobertura vigente: Sí\n- Cobertura hasta: 2027-06-11\n- Ticket: SOP-003\n- Producto: PC\n- Motivo: Mi tepc dejó de encender\n- Estado del ticket: Abierto\n- Prioridad: Media\n\nEl caso quedó registrado para seguimiento técnico. No requiere transferencia inmediata.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:05:20",
+    "cliente": "Es que lo necesito urgente, quiero un hablar con un agente",
+    "agente": "Entiendo, Sara. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:05:42",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:05:43",
+    "cliente": "Ana",
+    "agente": "Gracias, Ana. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:05:47",
+    "cliente": "Quiero saber dónde está mi pedido.\"",
+    "agente": "Para poder ayudarte con tu pedido, Ana, necesito el número de pedido o tu número de identificación. ¿Me lo podrías proporcionar?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:05:54",
+    "cliente": "12345678",
+    "agente": "Ana, no encuentro ningún pedido con el número 12345678. ¿Podrías verificar si el número es correcto o proporcionarme tu número de identificación para buscarlo?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:06:16",
+    "cliente": "Es mi numero de identificación",
+    "agente": "¡Gracias, Ana! Tu pedido con ID **PED-001** de un **MacBook Air M2** se encuentra **En tránsito** y la fecha estimada de entrega es el **15 de junio de 2026**. La dirección de entrega registrada es **Medellín**.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:06:42",
+    "cliente": "Gracias",
+    "agente": "De nada, Ana. ¿Hay algo más en lo que pueda ayudarte hoy?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:06:50",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:06:53",
+    "cliente": "Juan",
+    "agente": "Gracias, Juan. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Juan",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:07:17",
+    "cliente": "Necesito un portátil para diseño gráfico por menos de 5 millones",
+    "agente": "Error temporal del sistema.",
+    "nombre_cliente": "Juan",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:41:12",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:41:17",
+    "cliente": "Ana",
+    "agente": "Gracias, Ana. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:41:27",
+    "cliente": "Necesito un portátil para diseño gráfico por menos de 5 millones",
+    "agente": "¡Claro que sí, Ana! Para diseño gráfico y con un presupuesto de hasta 5 millones de pesos colombianos, te puedo recomendar el **MacBook Air M2**.\n\nEste portátil es excelente para diseño por su potente chip M2 y su optimización para tareas creativas. Su precio es de $4.800.000, lo cual se ajusta perfectamente a tu presupuesto.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:41:54",
+    "cliente": "Qué otras opciones hay?",
+    "agente": "Ana, además del MacBook Air M2, en nuestro catálogo tenemos el **ASUS ROG Strix G16**.\n\nEste portátil también es muy bueno para diseño, además de gaming, pero su precio es de $5.200.000, lo que excede un poco tu presupuesto de 5 millones de pesos.\n\nEl MacBook Air M2 sigue siendo la opción que mejor se ajusta a tu presupuesto y necesidad de diseño gráfico.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:42:09",
+    "cliente": "Cuál es la diferencia entre cada uno?",
+    "agente": "Ana, te explico las diferencias entre el MacBook Air M2 y el ASUS ROG Strix G16:\n\n*   **MacBook Air M2:**\n    *   **Precio:** $4.800.000\n    *   **Uso principal:** Diseño y oficina. Es conocido por su eficiencia y rendimiento optimizado para tareas creativas, además de ser muy portátil.\n\n*   **ASUS ROG Strix G16:**\n    *   **Precio:** $5.200.000\n    *   **Uso principal:** Gaming y diseño. Este portátil está diseñado para ofrecer un alto rendimiento en juegos y tareas exigentes de diseño, lo que a menudo implica componentes más potentes y una estética más orientada al gaming.\n\nEn resumen, el MacBook Air M2 es una excelente opción si tu prioridad es el diseño gráfico con un presupuesto ajustado y valoras la portabilidad y la eficiencia. El ASUS ROG Strix G16 es más potente y versátil para gaming y diseño, pero tiene un precio un poco más elevado.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:42:19",
+    "cliente": "Quiero comprar el macbook",
+    "agente": "Para continuar necesito validar tus datos.\nEmpecemos con tu número de identificación (CC, TI, PPT).",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:43:01",
+    "cliente": "1030445569",
+    "agente": "¿Cuál es tu nombre completo?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:43:03",
+    "cliente": "Ana",
+    "agente": "¿Cuál es tu teléfono?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:43:14",
+    "cliente": "3125493",
+    "agente": "El teléfono debe tener exactamente 10 dígitos.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:43:21",
+    "cliente": "3158973456",
+    "agente": "¿Cuál es tu correo electrónico?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T22:43:23",
+    "cliente": "ana",
+    "agente": "Correo electrónico inválido.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:04:30",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:04:33",
+    "cliente": "Ana",
+    "agente": "Gracias, Ana. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:04:44",
+    "cliente": "Necesito un portátil para diseño gráfico por menos de 5 millones.\"",
+    "agente": "¡Claro que sí, Ana! Para diseño gráfico y con un presupuesto de menos de 5 millones de pesos colombianos, te recomiendo el **MacBook Air M2**.\n\nEste portátil es excelente para tus necesidades por varias razones:\n*   **Rendimiento:** El chip M2 de Apple ofrece un rendimiento excepcional para tareas de diseño gráfico, edición de video y multitarea.\n*   **Pantalla:** Cuenta con una pantalla Liquid Retina que te brindará colores vibrantes y detalles nítidos, crucial para trabajos de diseño.\n*   **Portabilidad:** Es ligero y delgado, ideal si necesitas llevarlo contigo a diferentes lugares.\n*   **Batería:** La duración de la batería es impresionante, lo que te permitirá trabajar por más tiempo sin preocuparte por cargarlo.\n\nSu precio es de $4.800.000, lo cual se ajusta perfectamente a tu presupuesto. ¿Te gustaría saber más sobre este portátil o explorar alguna otra opción?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:05:00",
+    "cliente": "Tienes más opciones?",
+    "agente": "Ana, en este momento, el MacBook Air M2 es la opción que mejor se ajusta a tus necesidades de diseño gráfico y presupuesto de menos de 5 millones de pesos colombianos. Es un equipo muy potente y versátil para esas tareas.\n\n¿Hay alguna característica específica que estés buscando en un portátil que no cubra el MacBook Air M2? Así podría intentar buscar algo más específico para ti.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:05:16",
+    "cliente": "Quiero comprarlo",
+    "agente": "Para continuar necesito validar tus datos.\nEmpecemos con tu número de identificación (CC, TI, PPT).",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:05:49",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:05:51",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:06:03",
+    "cliente": "Necesito un portátil para diseño gráfico por menos de 4 millones",
+    "agente": "Lo siento, Sara, no pude encontrar un portátil que se ajuste a tus necesidades de diseño gráfico y que esté dentro de tu presupuesto de 4 millones de pesos colombianos.\n\n¿Te gustaría que buscara opciones con un presupuesto un poco más alto o tienes alguna otra preferencia que pueda considerar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 4000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:12:51",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:12:54",
+    "cliente": "Ana",
+    "agente": "Gracias, Ana. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:13:23",
+    "cliente": "Necesito un portátil para diseño gráfico por menos de 5 millones",
+    "agente": "¡Claro que sí, Ana! Para diseño gráfico y con un presupuesto de hasta 5 millones de pesos colombianos, te puedo recomendar dos excelentes opciones:\n\n1.  **MacBook Air M2**: Este portátil es ideal para diseño y trabajo de oficina. Su precio es de $4.800.000.\n2.  **ASUS ROG Strix G16**: Aunque es un portátil enfocado en gaming, también es muy potente para diseño. Su precio es de $4.200.000.\n\nAmbos equipos te ofrecerán un excelente rendimiento para tus tareas de diseño gráfico. ¿Te gustaría que te dé más detalles sobre alguno de ellos o tienes alguna otra pregunta?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:14:16",
+    "cliente": "QCuál es la diferencia?",
+    "agente": "Error temporal del sistema.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:15:40",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:15:44",
+    "cliente": "Ana",
+    "agente": "Gracias, Ana. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:15:55",
+    "cliente": "Necesito un portátil para diseño gráfico por menos de 5 millones",
+    "agente": "¡Claro que sí, Ana! Para diseño gráfico y con un presupuesto de menos de 5 millones de pesos colombianos, te puedo recomendar dos excelentes opciones:\n\n1.  **MacBook Air M2**: Tiene un precio de $4.800.000. Es ideal para diseño y también para uso de oficina.\n2.  **ASUS ROG Strix G16**: Este portátil tiene un precio de $4.200.000. Es una excelente opción si además de diseño, te interesa el gaming.\n\nAmbos son muy buenas alternativas para lo que necesitas. ¿Te gustaría saber más detalles de alguno de ellos o tienes alguna otra pregunta?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:16:15",
+    "cliente": "Qué diferencia tienen?",
+    "agente": "Ana, la principal diferencia entre el MacBook Air M2 y el ASUS ROG Strix G16 radica en su enfoque de uso y algunas características clave:\n\n*   **MacBook Air M2**:\n    *   **Precio:** $4.800.000\n    *   **Uso principal:** Diseño y oficina. Es conocido por su eficiencia energética, rendimiento optimizado para tareas creativas y su sistema operativo macOS, que es muy popular entre profesionales del diseño.\n\n*   **ASUS ROG Strix G16**:\n    *   **Precio:** $4.200.000\n    *   **Uso principal:** Gaming y diseño. Este portátil está diseñado para ofrecer un alto rendimiento, especialmente en juegos y aplicaciones que requieren mucha potencia gráfica, gracias a sus componentes más robustos.\n\nEn resumen, si tu prioridad es un equipo optimizado para diseño con un ecosistema específico y gran portabilidad, el MacBook Air M2 es una excelente opción. Si buscas un equipo con más potencia bruta que también te sirva para gaming, el ASUS ROG Strix G16 podría ser más adecuado y además es un poco más económico.\n\n¿Hay algún aspecto específico que te interese comparar, como el procesador, la memoria RAM o el almacenamiento?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:16:24",
+    "cliente": "Quiero comprar el macbook",
+    "agente": "Para continuar necesito validar tus datos.\nEmpecemos con tu número de identificación (CC, TI, PPT).",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:17:26",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:17:29",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:17:34",
+    "cliente": "Quiero saber dónde está mi pedido",
+    "agente": "Claro, Sara. Para poder ayudarte con eso, necesito el número de tu pedido o tu número de identificación. ¿Me los podrías proporcionar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:17:43",
+    "cliente": "1020222529",
+    "agente": "¡Hola, Sara! Tu pedido PED-003 de Macbook Neo ya fue entregado el 11 de junio de 2026 en Cali.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:17:55",
+    "cliente": "quiero hablar con un agente",
+    "agente": "Entiendo, Sara. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:18:33",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:18:36",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:18:41",
+    "cliente": "Mi televisor dejó de encender y tiene garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:18:47",
+    "cliente": "1020222529",
+    "agente": "Listo, Sara, validé la cobertura de garantía y registré el caso.\n- Garantía: GAR-004\n- Cobertura vigente: Sí\n- Cobertura hasta: 2027-06-11\n- Ticket: SOP-004\n- Producto: Televisor\n- Motivo: Mi televisor dejó de encender\n- Estado del ticket: Abierto\n- Prioridad: Media\n\nEl caso quedó registrado para seguimiento técnico. No requiere transferencia inmediata.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:19:18",
+    "cliente": "NECESITO UN AGENTE YA!",
+    "agente": "Entiendo, Sara. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:19:32",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:19:36",
+    "cliente": "Mariana",
+    "agente": "Gracias, Mariana. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Mariana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:19:44",
+    "cliente": "Quiero un computador de oficina",
+    "agente": "Claro, Mariana. Para poder recomendarte el mejor computador de oficina, ¿me podrías indicar cuál es tu presupuesto?",
+    "nombre_cliente": "Mariana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:19:56",
+    "cliente": "5 millones",
+    "agente": "¡Excelente elección, Mariana! Con un presupuesto de 5 millones de pesos, te puedo recomendar las siguientes opciones para un computador de oficina:\n\n*   **MacBook Air M2**: Ideal si buscas un equipo potente y ligero, perfecto para diseño y tareas de oficina. Su precio es de $4.800.000.\n*   **Lenovo ThinkPad E14**: Una excelente opción para uso exclusivo de oficina, conocido por su durabilidad y rendimiento. Su precio es de $3.900.000.\n*   **MacBook Neo**: Una alternativa versátil que se adapta bien para uso en la escuela, universidad, diario y oficina. Su precio es de $3.500.000.\n\n¿Te gustaría que te dé más detalles sobre alguno de estos modelos o tienes alguna otra preferencia?",
+    "nombre_cliente": "Mariana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:20:04",
+    "cliente": "Quiero comprar un macbook neo",
+    "agente": "Para continuar necesito validar tus datos.\nEmpecemos con tu número de identificación (CC, TI, PPT).",
+    "nombre_cliente": "Mariana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:20:14",
+    "cliente": "10205567890",
+    "agente": "¿Cuál es tu nombre completo?",
+    "nombre_cliente": "Mariana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:20:17",
+    "cliente": "Mariana ",
+    "agente": "¿Cuál es tu teléfono?",
+    "nombre_cliente": "Mariana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:20:24",
+    "cliente": "312543",
+    "agente": "El teléfono debe tener exactamente 10 dígitos.",
+    "nombre_cliente": "Mariana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:20:34",
+    "cliente": "3127890989",
+    "agente": "¿Cuál es tu correo electrónico?",
+    "nombre_cliente": "Mariana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:20:36",
+    "cliente": "ana",
+    "agente": "Correo electrónico inválido.",
+    "nombre_cliente": "Mariana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:26:08",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:26:11",
+    "cliente": "Ana",
+    "agente": "Gracias, Ana. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:26:17",
+    "cliente": "Necesito un portátil para diseño gráfico por menos de 5 millones",
+    "agente": "¡Claro que sí, Ana! Para diseño gráfico y con un presupuesto de hasta 5 millones de pesos colombianos, te puedo recomendar dos excelentes opciones:\n\n1.  **MacBook Air M2**: Este portátil es ideal para diseño y trabajo de oficina. Su precio es de $4.800.000.\n2.  **ASUS ROG Strix G16**: Si buscas algo con un enfoque más potente que también sirve para diseño, esta opción es muy buena y su precio es de $4.200.000.\n\nAmbos equipos te ofrecerán un excelente rendimiento para tus tareas de diseño gráfico. ¿Te gustaría que te dé más detalles sobre alguno de ellos o tienes alguna otra pregunta?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:26:33",
+    "cliente": "Cuál es la diferencia?",
+    "agente": "Ana, el MacBook Air M2 es conocido por su eficiencia y rendimiento optimizado para tareas de diseño y oficina, con un enfoque en la portabilidad y la duración de la batería. Es una excelente opción si buscas un equipo ligero y potente para trabajar con software de diseño.\n\nPor otro lado, el ASUS ROG Strix G16 es un portátil más orientado al gaming, lo que significa que cuenta con componentes de alto rendimiento, como tarjetas gráficas dedicadas, que también son muy beneficiosas para tareas de diseño gráfico exigentes. Es una opción más robusta y potente en términos de procesamiento gráfico.\n\nEn resumen, el MacBook Air M2 destaca por su equilibrio entre rendimiento y portabilidad, mientras que el ASUS ROG Strix G16 ofrece una potencia bruta superior, especialmente en gráficos, lo que puede ser ventajoso para proyectos de diseño más intensivos.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:26:52",
+    "cliente": "Quiero el macbook",
+    "agente": "Entiendo, Ana. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:31:04",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:31:08",
+    "cliente": "Necesito un portátil para diseño gráfico por menos de 5 millones",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:31:12",
+    "cliente": "Ana",
+    "agente": "Gracias, Ana. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:31:21",
+    "cliente": "Necesito un portátil para diseño gráfico por menos de 5 millones",
+    "agente": "¡Claro que sí, Ana! Para diseño gráfico y con un presupuesto de menos de 5 millones de pesos colombianos, te puedo recomendar dos excelentes opciones:\n\n1.  **MacBook Air M2**: Este portátil es ideal para diseño por su rendimiento y optimización. Su precio es de $4.800.000.\n2.  **ASUS ROG Strix G16**: Aunque es un portátil enfocado en gaming, también es muy potente para diseño gráfico debido a sus especificaciones. Su precio es de $4.200.000.\n\nAmbos equipos te ofrecerán un excelente rendimiento para tus tareas de diseño. ¿Te gustaría saber más detalles de alguno de ellos o tienes alguna otra preferencia?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:32:01",
+    "cliente": "Qué diferencia tienen?",
+    "agente": "Ana, la principal diferencia entre el MacBook Air M2 y el ASUS ROG Strix G16 radica en su enfoque y sistema operativo, aunque ambos son excelentes para diseño gráfico:\n\n*   **MacBook Air M2**:\n    *   **Precio:** $4.800.000\n    *   **Uso principal:** Diseño y oficina.\n    *   **Sistema Operativo:** macOS. Es conocido por su estabilidad, optimización de software para diseño y una interfaz de usuario intuitiva.\n    *   **Rendimiento:** El chip M2 de Apple ofrece un rendimiento muy eficiente y potente para tareas de diseño, con una excelente duración de batería.\n    *   **Diseño:** Suele ser más ligero y delgado, con un diseño premium.\n\n*   **ASUS ROG Strix G16**:\n    *   **Precio:** $4.200.000\n    *   **Uso principal:** Gaming y diseño.\n    *   **Sistema Operativo:** Generalmente Windows. Ofrece una gran compatibilidad con una amplia gama de software y hardware.\n    *   **Rendimiento:** Al ser un portátil gaming, cuenta con procesadores y tarjetas gráficas dedicadas de alta gama que son muy potentes para renderizado y tareas exigentes de diseño.\n    *   **Diseño:** Tiende a ser más robusto y puede ser un poco más pesado debido a sus componentes de alto rendimiento y sistemas de refrigeración.\n\nEn resumen, si buscas una experiencia más integrada y optimizada para diseño con un sistema operativo específico y un diseño más portátil, el MacBook Air M2 es una gran opción. Si prefieres la versatilidad de Windows, un rendimiento gráfico bruto superior y un precio un poco más bajo, el ASUS ROG Strix G16 es una excelente alternativa.\n\n¿Hay algún aspecto específico que te interese comparar más a fondo, Ana?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:32:10",
+    "cliente": "Quiero comprar la macbook",
+    "agente": "Para continuar necesito validar tus datos.\nEmpecemos con tu número de identificación (CC, TI, PPT).",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:33:05",
+    "cliente": "10",
+    "agente": "La identificación debe tener entre 4 y 11 dígitos.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:33:13",
+    "cliente": "1030444567",
+    "agente": "¿Cuál es tu nombre completo?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:33:14",
+    "cliente": "Ana",
+    "agente": "¿Cuál es tu teléfono?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:33:15",
+    "cliente": "",
+    "agente": "",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:37:14",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:37:17",
+    "cliente": "Ana",
+    "agente": "Gracias, Ana. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:37:24",
+    "cliente": "Necesito un portátil para diseño gráfico por menos de 5 millones",
+    "agente": "¡Claro que sí, Ana! Para diseño gráfico y con un presupuesto de hasta 5 millones de pesos colombianos, te puedo recomendar dos excelentes opciones:\n\n1.  **MacBook Air M2**: Este portátil es ideal para diseño y trabajo de oficina. Su precio es de $4.800.000.\n2.  **ASUS ROG Strix G16**: Si buscas algo con un enfoque más potente que también sirve para diseño, esta opción es muy buena y su precio es de $4.200.000.\n\nAmbos equipos te ofrecerán un excelente rendimiento para tus tareas de diseño gráfico. ¿Te gustaría que te dé más detalles sobre alguno de ellos o tienes alguna otra pregunta?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:37:41",
+    "cliente": "Qué diferencian?",
+    "agente": "Ana, el **MacBook Air M2** es un portátil más enfocado en la eficiencia y la portabilidad, ideal para diseño y tareas de oficina. Es conocido por su rendimiento optimizado y su sistema operativo macOS.\n\nPor otro lado, el **ASUS ROG Strix G16** es un equipo más potente, diseñado para gaming pero también excelente para diseño gráfico debido a sus especificaciones de hardware más robustas, como una tarjeta gráfica dedicada. Es una opción más orientada al rendimiento bruto.\n\nEn resumen, si buscas un equilibrio entre portabilidad, eficiencia y un ecosistema específico para diseño, el MacBook Air M2 es una gran opción. Si priorizas la potencia y el rendimiento para tareas más exigentes, el ASUS ROG Strix G16 podría ser más adecuado.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:37:52",
+    "cliente": "Quiero comprar el macbook",
+    "agente": "Para continuar necesito validar tus datos.\nEmpecemos con tu número de identificación (CC, TI, PPT).",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:38:13",
+    "cliente": "10",
+    "agente": "La identificación debe tener entre 4 y 11 dígitos.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:38:22",
+    "cliente": "1030444569",
+    "agente": "¿Cuál es tu nombre completo?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:38:24",
+    "cliente": "Ana",
+    "agente": "¿Cuál es tu teléfono?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:38:30",
+    "cliente": "3145678990",
+    "agente": "¿Cuál es tu correo electrónico?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": 5000000.0
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:39:27",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:39:28",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:39:32",
+    "cliente": "Quiero saber dónde está mi pedido",
+    "agente": "Claro, Sara. Para poder ayudarte con eso, necesito el número de tu pedido o tu número de identificación. ¿Me los podrías proporcionar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:39:43",
+    "cliente": "1020222529",
+    "agente": "¡Hola, Sara! Tu pedido PED-003 de un Macbook Neo ya fue entregado. La entrega se realizó en Cali el 11 de junio de 2026.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:40:01",
+    "cliente": "Quiero un agente huma ya!",
+    "agente": "Entiendo, Sara. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:40:21",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:40:25",
+    "cliente": "Carlos",
+    "agente": "Gracias, Carlos. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:40:28",
+    "cliente": "Mi televisor dejó de encender y tiene garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:40:41",
+    "cliente": "87654321",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:41:13",
+    "cliente": "Quiero registrar una nueva garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito el producto y el motivo de la solicitud y tu número de identificación.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:41:22",
+    "cliente": "Televisor, no enciende, 87654321",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:41:35",
+    "cliente": "Quiero registrar una nueva solicitud de garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito el producto y tu número de identificación.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:41:57",
+    "cliente": "televisor, 87654321",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:42:21",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:42:26",
+    "cliente": "Carlos",
+    "agente": "Gracias, Carlos. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:42:41",
+    "cliente": "Mi tepc dejó de encender y tiene garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:42:50",
+    "cliente": "Mi87654321",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:42:58",
+    "cliente": "Mi numero de identificación es 87654321",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:44:30",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:44:32",
+    "cliente": "Carlos",
+    "agente": "Gracias, Carlos. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:44:47",
+    "cliente": "Necesito una garantía por mi pc que no enciende",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:44:50",
+    "cliente": "87654321",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:45:13",
+    "cliente": "necesito usolicitar una garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito el producto y tu número de identificación.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:45:31",
+    "cliente": "computador, {",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:45:31",
+    "cliente": "    \"garantia_id\": \"GAR-003\",",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:45:31",
+    "cliente": "    \"cliente_id\": \"CLI-003\",",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:45:31",
+    "cliente": "    \"identificacion\": \"1020222529\",",
+    "agente": "Listo, Carlos, validé la cobertura de garantía y registré el caso.\n- Garantía: GAR-003\n- Cobertura vigente: Sí\n- Cobertura hasta: 2027-06-11\n- Ticket: SOP-005\n- Producto: PC\n- Motivo: \"identificacion\": \"\"\n- Estado del ticket: Abierto\n- Prioridad: Media\n\nEl caso quedó registrado para seguimiento técnico. No requiere transferencia inmediata.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:45:33",
+    "cliente": "    \"producto\": \"PC\",",
+    "agente": "Gracias, Carlos. Ya registramos la solicitud de garantía para tu PC con la identificación 1020222529. El ticket de soporte es SOP-005.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:45:35",
+    "cliente": "    \"estado\": \"Caso registrado\",",
+    "agente": "Entendido, Carlos. El caso ya está registrado. ¿Hay algo más en lo que pueda ayudarte?",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:45:36",
+    "cliente": "    \"cobertura_hasta\": \"2027-06-11\",",
+    "agente": "Gracias, Carlos. Esa es la fecha de cobertura de tu garantía. ¿Hay algo más en lo que pueda ayudarte hoy?",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:45:38",
+    "cliente": "    \"ticket_id\": \"SOP-003\",",
+    "agente": "Gracias, Carlos. Entendido, ese es el número de ticket. ¿Necesitas algo más?",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:45:39",
+    "cliente": "    \"requiere_asesor\": false,",
+    "agente": "Entiendo, Carlos. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Carlos",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:46:36",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:46:37",
+    "cliente": "Ana",
+    "agente": "Gracias, Ana. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:46:51",
+    "cliente": "Mi tepc no enciende y aún tiene garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:46:54",
+    "cliente": "1020222529",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:47:08",
+    "cliente": "Necesito solicitar la garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito el producto y tu número de identificación.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:47:15",
+    "cliente": "Macbook Neo, Mi televisor dejó de encender y tiene garantía.\"",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:47:24",
+    "cliente": "Macbook Neo, 1020222529",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:47:33",
+    "cliente": "Registra una nueva garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito el producto y tu número de identificación.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:47:40",
+    "cliente": "Macbook Neo, 1020222529",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:48:30",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:48:34",
+    "cliente": "Ana",
+    "agente": "Gracias, Ana. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:48:42",
+    "cliente": "Necesito saber el estado de mi garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:48:47",
+    "cliente": "12345678",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:49:16",
+    "cliente": "Macbook Air M2, 12345678",
+    "agente": "",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:49:18",
+    "cliente": "",
+    "agente": "",
+    "nombre_cliente": "Ana",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:49:57",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:50:00",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:50:11",
+    "cliente": "Quiero saber como va mi garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:50:16",
+    "cliente": "1020222529",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:50:34",
+    "cliente": "GAR-001",
+    "agente": "",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:51:23",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:51:26",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:51:43",
+    "cliente": "Necesito una garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito el producto y tu número de identificación.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:51:54",
+    "cliente": "Macbook Neo, 1020222529",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:52:04",
+    "cliente": "Quiero solicitar una nueva garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito el producto y el motivo de la solicitud y tu número de identificación.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:52:10",
+    "cliente": "Macbook Neo, 1020222529",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:52:19",
+    "cliente": "una nuevaaa",
+    "agente": "Entendido, Sara. Para registrar una nueva solicitud de garantía para tu Macbook Neo con identificación 1020222529, necesito que me indiques el motivo de la solicitud. ¿Cuál es la falla o el problema que presenta el equipo?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:52:29",
+    "cliente": "No enciende",
+    "agente": "Entiendo, Sara. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:53:03",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:53:05",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:53:20",
+    "cliente": "Quiero solicitar una nueva garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito el producto y el motivo de la solicitud y tu número de identificación.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:53:33",
+    "cliente": "Macbook Neo, no enciende, 1020222529",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:53:41",
+    "cliente": "Registra una nueva",
+    "agente": "Entiendo, Sara. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:54:13",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:54:23",
+    "cliente": "NSara",
+    "agente": "Gracias, Nsara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Nsara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:54:35",
+    "cliente": "Mi pc no enciende y está recien comprado",
+    "agente": "Hola Nsara, lamento mucho escuchar que tu PC no enciende. Para poder ayudarte con la garantía, ¿podrías proporcionarme tu número de identificación, por favor? Así puedo verificar el estado de la garantía de tu PC.",
+    "nombre_cliente": "Nsara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:54:43",
+    "cliente": "1020222529",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito el producto y tu número de identificación.",
+    "nombre_cliente": "Nsara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:54:50",
+    "cliente": "Macbook Neo, 1020222529",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Nsara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:55:02",
+    "cliente": "Necesito solicitar la garantía ",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito el producto y tu número de identificación.",
+    "nombre_cliente": "Nsara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:55:08",
+    "cliente": "Macbook Neo, 1020222529",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Nsara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:55:16",
+    "cliente": "Una nueva",
+    "agente": "Entiendo, Nsara. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Nsara",
+    "intent": null,
+    "producto_interes": "MacBook Air M2",
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:55:44",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:55:46",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:55:57",
+    "cliente": "Mi pc está nuevo y no enciende, cómo solicito una garantía?",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:56:01",
+    "cliente": "1020222529",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:58:09",
+    "cliente": "Necesito solicitar salir",
+    "agente": "Entiendo, Sara. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:58:17",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:58:19",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:58:25",
+    "cliente": "Mi pc está nuevo y no enciende, cómo solicito una garantía?",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:58:29",
+    "cliente": "1020222529",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:59:08",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:59:09",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:59:22",
+    "cliente": "hOLA",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:59:28",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:59:30",
+    "cliente": "Mi pc está nuevo y no enciende, cómo solicito una garantía?",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-11T23:59:35",
+    "cliente": "1020222529",
+    "agente": "No encontré una garantía vigente asociada a ese producto e identificación. Por favor verifica el producto, la identificación o comparte el número de garantía.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-12T00:09:38",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-12T00:09:39",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-12T00:09:48",
+    "cliente": "Mi pc está nuevo y no enciende, quiero una garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-12T00:09:51",
+    "cliente": "1020222529",
+    "agente": "Listo, Sara, no encontré una garantía vigente previa para esos datos, pero registré la solicitud y generé el ticket de soporte técnico.\n- Garantía: GAR-003\n- Cobertura vigente: No encontrada\n- Ticket: SOP-009\n- Producto: PC\n- Motivo: No enciende\n- Estado del ticket: Abierto\n- Prioridad: Media\n\nEl caso quedó registrado para seguimiento técnico. No requiere transferencia inmediata.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-12T00:10:00",
+    "cliente": "Quiero un agente ya, es urgente",
+    "agente": "Entiendo, Sara. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-12T00:10:48",
+    "cliente": "Hola",
+    "agente": "¡Hola! Antes de continuar, ¿me compartes tu nombre?",
+    "nombre_cliente": null,
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-12T00:10:49",
+    "cliente": "Sara",
+    "agente": "Gracias, Sara. ¿En qué producto o solicitud te puedo ayudar?",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-12T00:10:58",
+    "cliente": "Mi pc está nuevo y no enciende, quiero garantía",
+    "agente": "Para validar la cobertura y registrar el caso todavía necesito tu número de identificación.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-12T00:11:03",
+    "cliente": "1020222529",
+    "agente": "Listo, Sara, no encontré una garantía vigente previa para esos datos, pero registré la solicitud y generé el ticket de soporte técnico.\n- Garantía: GAR-003\n- Cobertura vigente: No encontrada\n- Ticket: SOP-010\n- Producto: PC\n- Motivo: No enciende\n- Estado del ticket: Abierto\n- Prioridad: Media\n\nEl caso quedó registrado para seguimiento técnico. No requiere transferencia inmediata.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  },
+  {
+    "thread_id": "cliente-001",
+    "fecha": "2026-06-12T00:11:19",
+    "cliente": "Quiero un agente YAAA",
+    "agente": "Entiendo, Sara. Te transferiré con un asesor humano. Finalizo esta conversación para que el equipo de soporte continúe la atención.",
+    "nombre_cliente": "Sara",
+    "intent": null,
+    "producto_interes": null,
+    "presupuesto": null
+  }
+]
